@@ -60,7 +60,7 @@ The Thunder family is my free exam-prep ecosystem for Indian students. **Thunder
 
 <p align="center">
 <a href="https://project.wondermayank.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-hub-dark.svg"><img src="assets/c-hub-light.svg" alt="Project Hub" width="398"></picture></a>
-<a href="https://github.com/wondermayank/logos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-logos-dark.svg"><img src="assets/c-logos-light.svg" alt="Logos" width="398"></picture></a>
+<a href="https://svg.wondermayank.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-logos-dark.svg"><img src="assets/c-logos-light.svg" alt="Logos" width="398"></picture></a>
 <a href="https://project.wondermayank.in/typing/hindi/hindi_typing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-typing-dark.svg"><img src="assets/c-typing-light.svg" alt="Hindi Typing" width="398"></picture></a>
 <a href="https://project.wondermayank.in/fun/Sign_language"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-sign-dark.svg"><img src="assets/c-sign-light.svg" alt="SignLearn" width="398"></picture></a>
 <a href="https://body.wondermayank.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/c-body-dark.svg"><img src="assets/c-body-light.svg" alt="Body School" width="398"></picture></a>
