@@ -73,10 +73,10 @@ The Thunder family is my free exam-prep ecosystem for Indian students. **Thunder
 
 <!-- LATEST-PROJECTS:START -->
 <p align="center">
-<a href="https://github.com/wondermayank/wonder-background"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-1-dark.svg"><img src="assets/auto/proj-1-light.svg" alt="wonder-background" width="398"></picture></a>
-<a href="https://3d.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-2-dark.svg"><img src="assets/auto/proj-2-light.svg" alt="3d" width="398"></picture></a>
-<a href="https://image.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-3-dark.svg"><img src="assets/auto/proj-3-light.svg" alt="wonder-image" width="398"></picture></a>
-<a href="https://selfcare.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-4-dark.svg"><img src="assets/auto/proj-4-light.svg" alt="skincare_final" width="398"></picture></a>
+<a href="https://github.com/wondermayank/pomodoro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-1-dark.svg"><img src="assets/auto/proj-1-light.svg" alt="pomodoro" width="398"></picture></a>
+<a href="https://shots.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-2-dark.svg"><img src="assets/auto/proj-2-light.svg" alt="shorts" width="398"></picture></a>
+<a href="https://github.com/wondermayank/wonder-background"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-3-dark.svg"><img src="assets/auto/proj-3-light.svg" alt="wonder-background" width="398"></picture></a>
+<a href="https://3d.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-4-dark.svg"><img src="assets/auto/proj-4-light.svg" alt="3d" width="398"></picture></a>
 </p>
 <!-- LATEST-PROJECTS:END -->
 
