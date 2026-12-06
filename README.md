@@ -73,10 +73,10 @@ The Thunder family is my free exam-prep ecosystem for Indian students. **Thunder
 
 <!-- LATEST-PROJECTS:START -->
 <p align="center">
-<a href="https://svg.wondermayank.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-1-dark.svg"><img src="assets/auto/proj-1-light.svg" alt="logos" width="398"></picture></a>
-<a href="https://3d.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-2-dark.svg"><img src="assets/auto/proj-2-light.svg" alt="3d" width="398"></picture></a>
-<a href="https://image.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-3-dark.svg"><img src="assets/auto/proj-3-light.svg" alt="wonder-image" width="398"></picture></a>
-<a href="https://github.com/wondermayank/pomodoro"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-4-dark.svg"><img src="assets/auto/proj-4-light.svg" alt="pomodoro" width="398"></picture></a>
+<a href="https://github.com/wondermayank/mockup"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-1-dark.svg"><img src="assets/auto/proj-1-light.svg" alt="mockup" width="398"></picture></a>
+<a href="https://github.com/wondermayank/wind-chimes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-2-dark.svg"><img src="assets/auto/proj-2-light.svg" alt="wind-chimes" width="398"></picture></a>
+<a href="https://svg.wondermayank.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-3-dark.svg"><img src="assets/auto/proj-3-light.svg" alt="logos" width="398"></picture></a>
+<a href="https://3d.wondermayank.in/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/auto/proj-4-dark.svg"><img src="assets/auto/proj-4-light.svg" alt="3d" width="398"></picture></a>
 </p>
 <!-- LATEST-PROJECTS:END -->
 
